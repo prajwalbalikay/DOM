@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            background-color: rgb(98, 139, 9);
+            color:rgb(5, 4, 4);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .head{
+            background-color: aqua;
+            color: aliceblue;
+            padding: 25px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading" class="demo">Mahalingapur</h1>
+    <button class="head" onclick="contain()">submit</button>
+    <script>
+        function contain(){
+             let result = document.getElementById("heading");
+        if(result.classList.contains("demo")){
+            alert("Already colour applied")
+        }
+        else{
+            alert("no colour");
+        }
+        }
+       
+    </script>
+</body>
+</html>
